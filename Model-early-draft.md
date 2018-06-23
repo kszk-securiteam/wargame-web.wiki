@@ -1,1 +1,1 @@
-![model draft](https://www.dropbox.com/s/57d6yp89ev05n4i/model_draft.jpg?dl=0)
+![model draft](https://www.dropbox.com/s/57d6yp89ev05n4i/model_draft.jpg?dl=1)
