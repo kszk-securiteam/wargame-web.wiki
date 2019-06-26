@@ -19,7 +19,7 @@ This will replace the built in python3 executable.
 - Create a database and a user that has all privileges on that database
 
 ## 3. Install redis
-- Install the `redis_server` package.
+- Install the `redis-server` package.
 - Edit the `/etc/redis/redis.conf` file: set `supervised` to `systemd`
 
 ## 4. Clone the repository
