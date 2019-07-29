@@ -19,3 +19,5 @@ Each challenge folder contains the following:
 - `setup.txt`: Setup instructions for the challenge (optional)
 
 `.gitkeep` files are ignored during import.
+
+`flag_qpa` and `flag_hacktivity` need to have the format `SECURITEAM{md5_hash}`.
