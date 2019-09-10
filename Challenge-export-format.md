@@ -4,7 +4,7 @@ Each challenge folder contains the following:
 - A `qpa-files` folder that contains the qpa variant of all public files
     - A `qpa-files/private` folder that contains the qpa variant of all private files
 - A `hacktivity-files` that contains the hacktivity variant of all public files
-    - A `qpa-files/private` that contains the hacktivity variant of all private files
+    - A `hacktivity-files/private` that contains the hacktivity variant of all private files
 - A `challenge.json` file that contains the following keys:
     - `title`: The title of the challenge
     - `flag_qpa`: The flag for the qpa variant of the challenge
