@@ -85,7 +85,7 @@ Restart=on-failure
 WantedBy=wargame-web.service
 ```
 
-- Create the daphne service file `/etc/nginx/sites-available/wargame-web-daphne.service`:
+- Create the daphne service file `/etc/systemd/system/wargame-web-daphne.service`:
 ```
 [Unit]
 Description=wargame-web daphne daemon
